@@ -1,7 +1,9 @@
-Log 2 -
-For this week I have just been looking for a new project idea to bring to the next meeting Emily and I have. I have found a couple of ideas that may be fitting but it will be decided on our next meeting date what we will go with.
+Log 3 9/25-10/1 -
+We met in person and brought our ideas together. We discussed several topics and even looked at new ones and finally came to the decision to do a raspberry pi amazon echo device. After deciding on our project we brought this idea to two different people and are using them as our personas. They are Gavin and Nathan. Nathan is a computer science student and Gavin is a coach at the school and is lass familiar with technology than Nathan. For the next week I will be researching what we need for the project, any languages we may have to use and general research into the topic like what raspberry pi to use, and what we will need to continue this project.
+Log 2 9/18 - 9/24 -
+For this week I have just been looking for a new project idea to bring to the next meeting Emily and I have. I have found a couple of ideas that may be fitting but it will be decided on our next meeting date what we will go with. My job for the next week was to research more ideas for the project and search for potential clients
 
-Log 1 -
+Log 1 9/11-9/17 -
 1) We held a meeting on 9/10 and it included Emily and Thane. We discussed how we were going to handle everything going forward with the project including assignments/roles. As for roles we decided since it is just the two of us and we work well together we would each do every role. The only assignments we gave were that Emily set up GitHub and the slack channel and Thane joined both of them. We also discussed potential topics we would like to do and decided to do more research/looking for what we might want to do before we decide on a topic.
 
 2) This past week we achieved setting up GitHub and the slack channel. We both also started our personal logs and added them to the GitHub Wiki in two separate pages.
