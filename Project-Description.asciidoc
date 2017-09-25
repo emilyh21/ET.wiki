@@ -1,0 +1,5 @@
+For this project we want to create our own Amazon echo with raspberry pi. Our goal is to not only create a different way of having an Amazon echo, but also so that the user can modify to their own need. Also, so that students can use this as an introduction to computer science. Another idea is to get students and ourselves more familiar with the Amazon developer environment. Our target platform would be people who want to be able to customize their echo more completely and modify to their specific needs. 
+
+Nathan Blauser - title: student, company:N/A, Email: blausna@quincy.edu
+
+Gavin Mueller - title: student/Head Mens Volleyball Coach, Company: Quincy University Mens Volleyball, email: muellga@quincy.edu
