@@ -1,7 +1,7 @@
 Personal log 3 - 9/25/2017 - 10/1/2017
 
 This week Thane and I continued to research on our own. Then when we met in person we talked over our different ideas for our project. Once we agreed on a project idea (Raspberry Pi Alexa) we started to talk about potential clients that would want this. We both first agreed that technology lovers and computer science students would be interested in not only purchasing this Raspberry Pi Alexa but also learning how to do it on there own. After talking about the potential clients we met with a fellow computer science student Nathan Blauser. We also met with   
-a non computer science student that is a tech lover Gavin (Men's volleyball coach). This next week Thane and I will look into what steps we need to take to begin this project. 
+a non computer science student that is a tech lover Gavin (Men's volleyball coach). We each added one persona. I added Nathan's info and Thane added Gavin's. We both workedon the project description together. This next week Thane and I will look into what steps we need to take to begin this project. 
 
 Personal log 2 - 9/18/2017 - 9/24/2017
 
