@@ -4,7 +4,9 @@ This week Thane and I continued to research on our own. Then when we met in pers
 
 
 Personal log 2 - 9/18/2017 - 9/24/2017
-This week I spent time researching project ideas on my own. Thane and I are going to talk about them next time we meet. I sort of have been finding a bunch of different project ideas not just web development type so that way Thane and I have options to pick from. 
+
+This week I spent time researching project
+ideas on my own. Thane and I are going to talk about them next time we meet. I sort of have been finding a bunch of different project ideas not just web development type so that way Thane and I have options to pick from. 
 
 Personal log 1 - 9/11/2017 - 9/17/2017
 
