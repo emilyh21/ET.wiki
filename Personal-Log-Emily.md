@@ -1,6 +1,12 @@
-Personal log 2 -
+Personal log 3 - 9/25/2017 - 10/1/2017
+
+This week Thane and I continued to research on our own. Then when we met in person we talked over our different ideas for our project. Once we agreed on a project idea (Raspberry Pi Alexa) we started to talk about potential clients that would want this. We both first agreed that technology lovers and computer science students would be interested in not only purchasing this Raspberry Pi Alexa but also learning how to do it on there own.  
+
+
+Personal log 2 - 9/18/2017 - 9/24/2017
 This week I spent time researching project ideas on my own. Thane and I are going to talk about them next time we meet. I sort of have been finding a bunch of different project ideas not just web development type so that way Thane and I have options to pick from. 
-Personal log 1 - 
+
+Personal log 1 - 9/11/2017 - 9/17/2017
 
 1. We held a meeting on 9/10 and it included Emily and Thane. We discussed how we were going to handle everything going forward with the project including assignments/roles. As for roles we decided since it is just the two of us and we work well together we would each do every role. The only assignments we gave were that Emily set up GitHub and the slack channel and Thane joined both of them. We also discussed potential topics we would like to do and decided to do more research/looking for what we might want to do before we decide on a topic.
 
