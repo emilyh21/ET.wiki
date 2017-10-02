@@ -1,3 +1,10 @@
+Log 4 10/1/2017 - 10/8/2017
+ - Team Progression - Changed topic to creating a web Crawler. Updated wiki pages and project description to better fit the new project idea. Meeting later this week to discuss research ideas/topics and finalize everything to make sure the project is on schedule.
+
+Individual Accomplishments - Reached out to new persona for client. Waiting on response back. Began researching languages to use for web crawler. Also looking into screaming frog as a model to possibly learn from or improve. 
+
+Individual tasks for next week - Hear back from new client and add persona to wiki. Continue researching information on best way to create this web crawler. Meet in person to present research found and begin to discuss our plan of action.  
+
 Personal log 3 - 9/25/2017 - 10/1/2017
 
 This week Thane and I continued to research on our own. Then when we met in person we talked over our different ideas for our project. Once we agreed on a project idea (Raspberry Pi Alexa) we started to talk about potential clients that would want this. We both first agreed that technology lovers and computer science students would be interested in not only purchasing this Raspberry Pi Alexa but also learning how to do it on there own. After talking about the potential clients we met with a fellow computer science student Nathan Blauser. We also met with   
