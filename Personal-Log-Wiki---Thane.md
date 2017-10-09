@@ -1,3 +1,10 @@
+Log 5 -
+Team Progression - Looked at the program screaming frog. Looked into programming languages to use for this project. Met in person to discuss findings along with what to demo in class on Monday.
+
+Individual Accomplishments - Researched into Python and C++ for software development of project. Set future meeting dates to discuss the next milestone.
+
+Individual tasks for next week - Meet in person to discuss rough design of web crawler. Further research how a web crawler works and different additions to make to our web crawler for ease of use.
+
 Log 4 - 
 Team Progression - Changed topic to creating a web Crawler. Updated wiki pages and project description to better fit the new project idea. Meeting later this week to discuss research ideas/topics and finalize everything to make sure the project is on schedule.
 
