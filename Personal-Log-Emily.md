@@ -1,4 +1,5 @@
 Log 5 10/8/2017 - 10/15/2017
+
 Team Progression : Looked at the program screaming frog along with looking at notes from Frank about what he thinks is wrong with screaming frog. Looked into programming languages to use for this project. 
 
 Individual Accomplishments : Finally heard back from persona client (he just had a kid so he took awhile to hear back from). Updated the persona info along with adding picture. Compared notes from client and looking at screaming frog. Researched programming languages. 
