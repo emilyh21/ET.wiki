@@ -1,3 +1,10 @@
+Log 5 10/8/2017 - 10/15/2017
+Team Progression : Looked at the program screaming frog along with looking at notes from Frank about what he thinks is wrong with screaming frog. Looked into programming languages to use for this project. 
+
+Individual Accomplishments : Finally heard back from persona client (he just had a kid so he took awhile to hear back from). Updated the persona info along with adding picture. Compared notes from client and looking at screaming frog. Researched programming languages. 
+
+Individual tasks for next week: Begin the process of designing our web crawler. While also continuing our research on how to design and make the web crawler.   
+  
 Log 4 10/1/2017 - 10/8/2017
  - Team Progression - Changed topic to creating a web Crawler. Updated wiki pages and project description to better fit the new project idea. Meeting later this week to discuss research ideas/topics and finalize everything to make sure the project is on schedule.
 
