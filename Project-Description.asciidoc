@@ -1,5 +1,5 @@
 For this project we want to create our own version sear engine optimization tool; a web crawler. A web crawler is used by SEO teams to find different things on a site primarily catching errors. How the user would use this is they would type in a url then the web crawler would scrape the internet looking for errors. Then it would output for the user to see which urls were okay and which had an error. Users for this kind of program would be a search engine optimization specialist and web developers. Typically they use this program before a site is taken live to catch any urls that have any kind of error.   
 
-Nathan Blauser - title: student, company:N/A, Email: blausna@quincy.edu
+Frank Korf - title: Web Developer, Launch Digital Marketing , Email: fkorf@launchdigitalmarketing.com
 
 Gavin Mueller - title: student/Head Mens Volleyball Coach, Company: Quincy University Mens Volleyball, email: muellga@quincy.edu
