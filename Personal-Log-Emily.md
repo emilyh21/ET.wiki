@@ -1,3 +1,10 @@
+Log 6 - Team Progression - Met to discuss design and functionality of program. Created rough design of program. Began writing code for web crawler(written in Python).
+
+Individual Accomplishments - Worked on rough design by drawing it out on a smart board then I created them on my computer in paint. 
+
+Individual tasks for next week - Turn our rough design into a detailed design. 
+
+
 Log 5 10/8/2017 - 10/15/2017
 
 Team Progression : Looked at the program screaming frog along with looking at notes from Frank about what he thinks is wrong with screaming frog. Looked into programming languages to use for this project. 
