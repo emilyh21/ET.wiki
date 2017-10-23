@@ -1,3 +1,10 @@
+Log 6 - 
+Team Progression - Met to discuss design and functionality of program. Created rough design of program. Began writing code for web crawler(written in Python). 
+
+Individual Accomplishments - Went to meeting. Discussed ideas for rough design and future detailed design. Researched into what a web crawler is.
+
+Individual tasks for next week - Meet to discuss further details of the design and finish the detailed design milestone. Create the detailed design and turn in it.
+
 Log 5 -
 Team Progression - Looked at the program screaming frog. Looked into programming languages to use for this project. Met in person to discuss findings along with what to demo in class on Monday.
 
