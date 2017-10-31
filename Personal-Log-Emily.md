@@ -1,3 +1,10 @@
+Log 7 : 
+Team Progression: Met to turn rough design into a detailed design. Created the detailed design of program. Continued to work on writing code in python. 
+
+Individual Accomplishments: Worked on recreating the rough design into a detailed design.
+
+Individual Task for next week: Look at the client list and make sure the program meets all of client needs. 
+
 Log 6 - Team Progression - Met to discuss design and functionality of program. Created rough design of program. Began writing code for web crawler(written in Python).
 
 Individual Accomplishments - Worked on rough design by drawing it out on a smart board then I created them on my computer in paint. 
