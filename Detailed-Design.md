@@ -1,6 +1,5 @@
 Main Page - 
 https://user-images.githubusercontent.com/31455026/32204937-62c7962e-bdba-11e7-94d1-7c96c757e037.png
-https://user-images.githubusercontent.com/31455026/32204937-62c7962e-bdba-11e7-94d1-7c96c757e037.png
 
 Tab Pages
 
