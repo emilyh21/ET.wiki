@@ -1,7 +1,10 @@
 Main Page - 
 ![](https://user-images.githubusercontent.com/31455026/32204937-62c7962e-bdba-11e7-94d1-7c96c757e037.png)
 
-Tab Pages
+This is where the user will input a url and an output will be displayed in the box. There will be different tabs available for the user to use to access more information about the url that was inputed.
+
+Tab Pages -
+This is where the user will be taken after clicking on one of the tabs. Each page will show information about the tab selected. There will also be abilities to export and clear information. In addition access to go back to the homepage.   
 
 AJAX Tab Page
 ![](https://user-images.githubusercontent.com/31455026/32204959-7dc237fe-bdba-11e7-8a19-72ec78059abb.png)
