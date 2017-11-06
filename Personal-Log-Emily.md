@@ -1,3 +1,9 @@
+Log 8 - Team Progression - Met to discuss Requirements milestone. Came up with a list of requirements and posted them to the wiki of our project. Held meetings with clients to discuss direction of program.
+
+Individual Accomplishments - Talked with Frank to discuss the program. Went to meeting to create requirement milestone and list of requirements after talking with client. 
+
+Individual tasks for next week - Hold a meeting with everyone and work on milestone 8 Architecture.
+
 Log 7 : 
 Team Progression: Met to turn rough design into a detailed design. Created the detailed design of program. Continued to work on writing code in python. 
 
