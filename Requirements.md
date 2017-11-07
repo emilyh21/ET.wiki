@@ -1,11 +1,4 @@
 1. User input box 
 2. Crawl 
-3. Output 
- 1. 3.1 Redirection  
- 1. 3.1 Broken Links 
- 1. 3.1 Meta Data 
- 1. 3.1 href attributes 
-4. Export output 
-1. 4.1 Spread Sheet 
-1. 4.2 Text File 
-1. 4.3 Share file  
+3. Output : 3.1 Redirection  3.2 Broken Links 3.3 Meta Data 3.3 href attributes 
+4. Export output : 4.1 Spread Sheet  4.2 Text File 4.3 Share file  
