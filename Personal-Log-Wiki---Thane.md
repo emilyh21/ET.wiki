@@ -1,3 +1,10 @@
+Log 9 -
+Team Progression - Met to complete the Architecture milestone. Spoke about how program will work based on the Architecture milestone. 
+
+Individual Accomplishments - Met with team members and finished milestone Architecture. 
+
+Individual Tasks for next week - Finish Milestone Source Control. Meet in person before class. Keep developing code and GUI and post to github.
+
 Log 8 -
 Team Progression - Met to discuss Requirements milestone. Came up with a list of requirements and posted them to the wiki of our project. Held meetings with clients to discuss direction of program.
 
