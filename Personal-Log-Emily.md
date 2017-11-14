@@ -1,3 +1,9 @@
+Log 9 - Team Progression - Met to complete the Architecture milestone. Spoke about how program will work based on the Architecture milestone.
+
+Individual Accomplishments - Met with team members and finished milestone Architecture.
+
+Individual Tasks for next week - Complete next milestone. Continue making progress with code. 
+
 Log 8 - Team Progression - Met to discuss Requirements milestone. Came up with a list of requirements and posted them to the wiki of our project. Held meetings with clients to discuss direction of program.
 
 Individual Accomplishments - Talked with Frank to discuss the program. Went to meeting to create requirement milestone and list of requirements after talking with client. 
