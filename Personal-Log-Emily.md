@@ -1,3 +1,9 @@
+Log 10 - Team Progression - Began uploading code to GitHub and creating the GUI for the web crawler.
+
+Individual Accomplishments - Uploaded the first web crawler script. Learned how to use git hub in a different way than used before. Ran into some issues with getting push and pull to work. 
+
+Individual tasks for next week - None(Thanksgiving break).
+
 Log 9 - Team Progression - Met to complete the Architecture milestone. Spoke about how program will work based on the Architecture milestone.
 
 Individual Accomplishments - Met with team members and finished milestone Architecture.
