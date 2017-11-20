@@ -1,3 +1,10 @@
+Log 10 -
+Team Progression - Began uploading code to GitHub and creating the GUI for the web crawler. 
+
+Individual Accomplishments - Uploaded the visual studio form to GitHub and worked on setting up the GUI. Setup a branch for the GUI to be worked on away from the master branch.
+
+Individual tasks for next week - None(Thanksgiving break).
+
 Log 9 -
 Team Progression - Met to complete the Architecture milestone. Spoke about how program will work based on the Architecture milestone. 
 
