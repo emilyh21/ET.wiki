@@ -1,3 +1,10 @@
+Log 11 - 
+Team Progression - 
+
+Individual Accomplishments - 
+
+Individual tasks for next week - 
+
 Log 10 -
 Team Progression - Began uploading code to GitHub and creating the GUI for the web crawler. 
 
