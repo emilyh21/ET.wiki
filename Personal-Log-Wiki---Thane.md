@@ -1,9 +1,9 @@
 Log 11 - 
-Team Progression - 
+Team Progression - Reconfigured GitHub database to reflect new project. Ran into conflicts integrating C# and Python with visual studio. Reworked project to work with C# only. Got web crawler to look for a specific URL and output information accordingly.
 
-Individual Accomplishments - 
+Individual Accomplishments - Integrated the new project in visual studio, along with adding it to GitHub.
 
-Individual tasks for next week - 
+Individual tasks for next week - Modifying code to fit project details. This includes : crawling for different tags, better looking GUI and output page.
 
 Log 10 -
 Team Progression - Began uploading code to GitHub and creating the GUI for the web crawler. 
