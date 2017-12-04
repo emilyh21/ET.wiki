@@ -1,3 +1,11 @@
+Log 11 
+Team: Ran into errors of integrating C# with python in Visual Studio. Re worked project to just be in C# not python and C#. Worked off structure and ideas behind code already had to come up with new concepts for this project. Came up a simple web crawler with a working GUI and C# while successfully web crawling. 
+
+Individual: Removed all old files no longer needed. Researched how we could make a web crawler in C#. 
+
+Next week Task: Continue to change code and learn how to use code to work with original plan for this project. Improving code, GUI, and researching more into web crawling in C#.  
+
+
 Log 10 - Team Progression - Began uploading code to GitHub and creating the GUI for the web crawler.
 
 Individual Accomplishments - Uploaded the first web crawler script. Learned how to use git hub in a different way than used before. Ran into some issues with getting push and pull to work. 
