@@ -4,6 +4,7 @@ Team Progression - Winter Break(Unable to work on project)
 Individual Accomplishments - Winter Break(Unable to work on project)
 
 Individual tasks for next week - Configure GUI to look more like detailed design.
+
 Log 11 - 
 Team Progression - Reconfigured GitHub database to reflect new project. Ran into conflicts integrating C# and Python with visual studio. Reworked project to work with C# only. Got web crawler to look for a specific URL and output information accordingly.
 
