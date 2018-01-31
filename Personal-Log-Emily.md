@@ -1,3 +1,7 @@
+Log 12 - Team Progression - Winter Break(Unable to work on project)
+Individual Accomplishments - Winter Break(Unable to work on project)
+Individual tasks for next week - Configure GUI to look more like detailed design.
+
 Log 11 
 Team: Ran into errors of integrating C# with python in Visual Studio. Re worked project to just be in C# not python and C#. Worked off structure and ideas behind code already had to come up with new concepts for this project. Came up a simple web crawler with a working GUI and C# while successfully web crawling. 
 
