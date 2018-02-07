@@ -1,3 +1,10 @@
+Log 13 -
+Team Progression - Updated GUI to look more like the detailed design
+
+Individual Accomplishments - Updated GUI, started to look into implementation of how web crawler is going to work.
+
+Individual tasks for next week - Begin adding functionalities to buttons on GUI and making sure they work properly.
+
 Log 12 -
 Team Progression - Winter Break(Unable to work on project)
 
