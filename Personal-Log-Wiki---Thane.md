@@ -1,3 +1,10 @@
+Log 14 -
+Team Progression - Got url to be typed in through textbox. Updated html page with information to be displayed.
+
+Individual Accomplishments - Added textbox. Got textbox working to search for url desired.
+
+Individual tasks for next week - Meet in person to discuss updates. Send beta to clients for review. 
+
 Log 13 -
 Team Progression - Updated GUI to look more like the detailed design
 
