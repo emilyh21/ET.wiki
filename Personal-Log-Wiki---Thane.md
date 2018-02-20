@@ -1,7 +1,7 @@
 Log 14 -
-Team Progression - Got url to be typed in through textbox. Updated html page with information to be displayed.
+Team Progression - Got url to be typed in through textbox. Updated html page with information to be displayed. Now creates folder and file to write html into and saves.
 
-Individual Accomplishments - Added textbox. Got textbox working to search for url desired.
+Individual Accomplishments - Added textbox. Got textbox working to search for url desired. Added functionality of folder creation and file creation.
 
 Individual tasks for next week - Meet in person to discuss updates. Send beta to clients for review. 
 
