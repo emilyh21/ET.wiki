@@ -1,3 +1,15 @@
+Log 14 - Team Progression - Got url to be typed in through textbox. Updated html page with information to be displayed. Now creates folder and file to write html into and saves.
+
+Individual Accomplishments - made progress with exported web page 
+
+Individual tasks for next week - Meet in person to discuss updates. Send beta to clients for review.
+
+Log 13 - Team Progression - Updated GUI to look more like the detailed design
+
+Individual Accomplishments - implement web crawler 
+
+Individual tasks for next week - work on export part of web crawler 
+
 Log 12 - Team Progression - Winter Break(Unable to work on project)
 Individual Accomplishments - Winter Break(Unable to work on project)
 Individual tasks for next week - Configure GUI to look more like detailed design.
