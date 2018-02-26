@@ -1,4 +1,6 @@
-ET User Manual
+_ET User Manual_
+***
+
 
 Once the application is open find this box. Here you can enter any kind of URL. 
 ![](https://user-images.githubusercontent.com/22379364/36649691-249a84fa-1a6d-11e8-84e7-6ebb5b504bf2.JPG)
