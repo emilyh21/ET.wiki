@@ -1,1 +1,1 @@
-App crashes if the website visited doesn't exist, needs error handling <br>
+App crashes if the website visited doesn't exist/no URL is typed, needs error handling <br>
