@@ -1,3 +1,7 @@
+Log 15 - Team progression: worked on fixing bugs that were found in group review
+Individual accomplishment: gave feed back to Sage and Austin about app. 
+Individual task for next week: work on making output page better
+
 Log 14 - Team Progression - Got url to be typed in through textbox. Updated html page with information to be displayed. Now creates folder and file to write html into and saves.
 
 Individual Accomplishments - made progress with exported web page 
