@@ -1,3 +1,10 @@
+Log 15 - 
+Team progression - Began working on Fixing bugs found in review
+
+Individual accomplishment - Tested Sage and Austin's project and gave feedback
+
+Individual task for next week - Test the next group's project and give feedback, work on fixing any bugs found from next group
+
 Log 14 -
 Team Progression - Got url to be typed in through textbox. Updated html page with information to be displayed. Now creates folder and file to write html into and saves.
 
