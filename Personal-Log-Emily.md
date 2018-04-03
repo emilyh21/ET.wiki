@@ -1,3 +1,7 @@
+Log 16- Team progression: worked on finishing group review & work on bugs 
+Individual accomplishment: reviewed and gave feedback to Blake and Jennifer on there site. 
+Task for next week: work on bugs 
+
 Log 15 - Team progression: worked on fixing bugs that were found in group review
 Individual accomplishment: gave feed back to Sage and Austin about app. 
 Individual task for next week: work on making output page better
