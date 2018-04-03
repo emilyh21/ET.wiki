@@ -1,3 +1,10 @@
+Log 16 -
+Team Progression - Working on fixing bug where web crawler runs without input and crashes, completed all group testing
+
+Individual accomplishment - Cross group testing completed
+
+Individual task for next week - Fix data entry bug for web crawler, sharpen up the GUI
+
 Log 15 - 
 Team progression - Began working on Fixing bugs found in review
 
