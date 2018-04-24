@@ -1,3 +1,10 @@
+Log 17 -
+Team Progression - Website created, fixed bugs, improved html output, improved crawling, can now crawl multiple times and saves under multiple html files
+
+Individual accomplishment - fixed bugs(input validation, improved label/button mechanics), implemented multiple crawls and saving for multiple outputs
+
+Individual task for next week - Nothing. Class is completed
+
 Log 16 -
 Team Progression - Working on fixing bug where web crawler runs without input and crashes, completed all group testing
 
