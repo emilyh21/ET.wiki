@@ -1,6 +1,6 @@
-Log 17 - Team progression: improved on design and functionality of web crawler for final release 
+Log 17 - Team progression: improved on design and functionality of web crawler for final release. Created google site for class. 
 Individual accomplishment: improved design on web crawler 
-Next week task: Prepare for finals and graduation 
+Next week task: Nothing class is over. 
 
 Log 16- Team progression: worked on finishing group review & work on bugs 
 Individual accomplishment: reviewed and gave feedback to Blake and Jennifer on there site. 
